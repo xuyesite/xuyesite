@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**xuyesite/xuyesite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm xuyesite 👋
 
-Here are some ideas to get you started:
+**Computer Science undergraduate · 文华学院**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building with AI, automation, and the web — learning by shipping small things.
+
+[![Website](https://img.shields.io/badge/Website-xuyesite.cv-2563eb?style=flat-square)](https://xuyesite.cv/)
+[![GitHub](https://img.shields.io/badge/GitHub-xuyesite-181717?style=flat-square&logo=github)](https://github.com/xuyesite)
+
+</div>
+
+---
+
+### 🧑‍💻 About
+
+- 🎓 Computer Science undergraduate (Class of 2026), Wenhua College
+- 🤖 Interested in AI tools, agents, and practical automation
+- 🌐 Personal website: [xuyesite.cv](https://xuyesite.cv/)
+- 🌱 Currently learning: C, Python, and modern web development
+
+### 🛠️ Tech Stack
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### 🔭 Focus
+
+- **AI & Agents** — exploring how AI assistants can do real, everyday work
+- **Automation** — scripts and workflows that save time
+- **Web** — personal site, small tools, and interactive pages
+
+---
+
+<div align="center">
+
+*Learning in public, one project at a time.*
+
+</div>
