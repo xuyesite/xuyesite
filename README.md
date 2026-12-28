@@ -36,6 +36,13 @@ Building with AI, automation, and the web — learning by shipping small things.
 - **Automation** — scripts and workflows that save time
 - **Web** — personal site, small tools, and interactive pages
 
+
+### 🏅 Certificates / 证书
+
+- **Tohoku University（日本东北大学）** — 《社会の中のAI～人工知能の技術と人間社会の未来展望～》(gacco ga149, MOOC 结业证书) · Completed 2026-12-28 · Score 95%
+
+<img src="assets/tohoku-ai-certificate.jpg" alt="Tohoku University AI MOOC certificate — XU YESITE, 95%" width="640">
+
 ---
 
 <div align="center">
